@@ -1,0 +1,8 @@
+# Ignore all analysis output files
+*
+
+# But keep this .gitignore file
+!.gitignore
+
+# Keep README
+!README.md

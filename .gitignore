@@ -23,6 +23,9 @@ build/
 raspberry-pi/logs/
 raspberry-pi/analysis_output/
 
+# Dataset citra mentah training (besar; tersedia atas permintaan)
+training/dataset/
+
 # PlatformIO build artifacts
 esp32/.pio/
 

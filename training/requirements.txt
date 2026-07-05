@@ -1,0 +1,16 @@
+# Training dependencies (untuk laptop/PC dengan GPU)
+ultralytics>=8.3.0
+torch>=2.0.0
+torchvision>=0.15.0
+opencv-python>=4.8.0
+numpy>=1.24.0
+Pillow>=10.0.0
+matplotlib>=3.8.0
+tensorboard>=2.15.0
+
+# Analytics dependencies
+pandas>=2.0.0
+seaborn>=0.13.0
+scikit-learn>=1.3.0
+
+# GUI (Tkinter built-in, no extra package needed)
